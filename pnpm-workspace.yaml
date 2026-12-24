@@ -6,9 +6,7 @@ allowBuilds:
   esbuild: true
   workerd: true
 minimumReleaseAgeExclude:
-  - '@shadcn/registry@0.1.4'
   - lucide-react@1.57.0
-  - shadcn@4.21.5
 overrides:
   # miniflare pins an exact undici 7 with known advisories. Remove this once
   # wrangler and its miniflare both use undici 7.30.4 or later on 7, or 8.14.1
